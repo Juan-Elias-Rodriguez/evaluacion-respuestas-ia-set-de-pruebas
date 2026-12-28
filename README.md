@@ -14,7 +14,7 @@ Repositorio del workshop de Coderhouse **"Evaluá respuestas de IA con un set de
 | 2 | Integración de rúbricas (5 dimensiones, 4 niveles) | [PDF](02-rubricas/Rodriguez_Juan_Preentrega2_Rubricas.pdf) | 94 |
 | 3 | Análisis y reporte de fallas (categoría y severidad S1 a S4) | [Excel](03-analisis-de-fallas/Rodriguez_Juan_Preentrega3_Analisis_de_Fallas.xlsx) | 100 |
 | 4 | Comparación de variantes A y B | [PDF](04-comparacion-de-variantes/Rodriguez_Juan_Preentrega4_Variantes.pdf) | 94 |
-| 5 | Reporte integral de evaluación de calidad de IA | [PDF](05-reporte-integral/Rodriguez_Juan_Entrega_Final_Reporte_IA.pdf) | Entregada |
+| 5 | Reporte integral de evaluación de calidad de IA | [PDF](05-reporte-integral/Rodriguez_Juan_Entrega_Final_Reporte_IA.pdf) | 94 |
 
 Los prompts exactos de las dos variantes están en [`04-comparacion-de-variantes/prompts/`](04-comparacion-de-variantes/prompts/).
 
